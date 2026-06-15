@@ -12,8 +12,14 @@ import { AssetsPage } from "./components/pages/AssetsPage";
 import { ContextEventsPage } from "./components/pages/ContextEventsPage";
 import { ManageUsersPage } from "./components/pages/ManageUsersPage";
 import { NotificationsPage } from "./components/pages/NotificationsPage";
+import { PushNotificationsPage } from "./components/pages/PushNotificationsPage";
+import { HeaderLandingPage } from "./components/pages/HeaderLandingPage";
 
 const router = createBrowserRouter([
+  {
+    path: "/landing",
+    Component: HeaderLandingPage,
+  },
   {
     path: "/",
     Component: Layout,
@@ -27,6 +33,7 @@ const router = createBrowserRouter([
       { path: "assets", Component: AssetsPage },
       { path: "context-events", Component: ContextEventsPage },
       { path: "manage-users", Component: ManageUsersPage },
+      { path: "push-notifications", Component: PushNotificationsPage },
       { path: "notifications", Component: NotificationsPage },
     ],
   },
